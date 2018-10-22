@@ -7,3 +7,8 @@ Outstanding issues
 - Scattering3D not working correctly
 - basic narrative documentation
 - incorporate examples into documentation using sphinx-gallery
+
+TO DO for release
+- rename to kymatio
+- make repo public
+- register on pypi
