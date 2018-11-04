@@ -9,7 +9,7 @@ Outstanding issues that need to be addressed before release
 - [ ] Scattering3D not working correctly (mike)
 - [ ] basic narrative documentation 
 - [ ] incorporate examples into documentation using sphinx-gallery
-- [ ] Merge PR for examples of 2d (Eugene)
+- [x] Merge PR for examples of 2d (Eugene)
 - [x] Have an example plotting filters to start a sphinx-gallery (Edouard)
 
 TO DO for release
