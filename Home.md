@@ -16,3 +16,7 @@ TO DO for release
 - [ ] rename to kymatio
 - [ ] make repo public
 - [ ] register on pypi
+
+
+# TO DO List (Post Release)
+- [ ] investigate the use of fp16 (cuFFT supports this and might give speedup)
