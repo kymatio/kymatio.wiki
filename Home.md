@@ -21,4 +21,4 @@ TO DO for release
 # TO DO List (Post Release)
 - [ ] investigate the use of fp16 (cuFFT supports this and might give speedup)
 - [ ] Differentiable skcuda (sckcuda is faster but currently not differentiable)
-
+- [ ] Example code for integration with tf and mxnet
